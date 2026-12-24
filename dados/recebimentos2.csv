@@ -1,0 +1,7 @@
+id;data_recebimento;fornecedor;produto;quantidade;valor_unitario
+7;2026-11-03;Fornecedor Alfa;luva;300;0,88
+8;05/11/2026; fornecedor gama;alcool gel;60;14,50
+9;;Fornecedor Beta;agulha;250;0,30
+3;12/10/2026;Fornecedor Alfa;mascara;500;0,45
+10;2026-11-18;Fornecedor Beta;seringa;abc;1,20
+11;25/11/2026;Fornecedor Alfa;luva;150;0,90
